@@ -1,0 +1,270 @@
+.bg-overlay {
+    background: url('../img/airnav_logo.png') no-repeat center center;
+
+    background-size: contain;
+    opacity: 0.30;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -9999;
+    pointer-events: none;
+}
+
+.navbar-navy {
+    background-color: #1e40af !important;
+}
+
+.navbar-size {
+    padding-top: 0.2rem;
+    padding-bottom: 0rem;
+    margin-bottom: 0rem;
+}
+
+.container-nav {
+    background-color: #F3950D;
+}
+
+/* .navbar-brand{
+    background-color: ;
+} */
+
+
+main,
+nav,
+footer {
+    position: relative;
+    z-index: 1;
+}
+
+body {
+    background-color: #a1a6aa;
+    position: relative;
+}
+
+/* Tabel responsif dan proporsional */
+.table {
+    font-size: 0.875rem;
+    /* 14px */
+    word-wrap: break-word;
+    table-layout: auto;
+}
+
+/* Ukuran dan jarak kolom tabel */
+.table th,
+.table td {
+    padding: 0.5rem 0.75rem;
+    vertical-align: middle;
+    text-align: left;
+    max-width: 160px;
+    white-space: normal;
+}
+
+.table thead th {
+    background-color: grey;
+    /* biru */
+    color: white;
+    /* teks putih */
+    text-align: center;
+}
+
+
+/* Tabel striping */
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: #f2f2f2;
+}
+
+/* Tombol kecil agar tidak melebihi kolom */
+.btn-sm {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+}
+
+/* Heading dan Summary */
+h2,
+h3,
+h4,
+h5 {
+    font-weight: 600;
+    color: #333;
+}
+
+p.text-muted {
+    font-size: 0.9rem;
+    color: #6c757d !important;
+    margin-top: 0.5rem;
+    margin-bottom: 1.25rem;
+}
+
+/* Ringkasan di bawah grafik agar sejajar */
+.bg-white.p-3.rounded.shadow-sm {
+    min-height: 280px;
+    overflow-x: auto;
+}
+
+/* Form filter */
+form select.form-select,
+form button {
+    font-size: 0.875rem;
+}
+
+/* Responsive container spacing */
+.container {
+    padding-bottom: 3rem;
+}
+
+
+/* Bagian ILS */
+/* form add transmission */
+.header-blue {
+    background-color: #001f3f;
+    /* navy blue */
+    color: white;
+    padding: 0.4rem 0.75rem;
+    border-radius: 0.4rem;
+    display: block;
+    font-weight: bold;
+    text-align: center;
+    /* supaya rata tengah */
+    margin: 0 auto 1rem auto;
+
+}
+
+
+.row-form {
+    background-color: #F5F7FA;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+}
+
+/* Layer untuk isi utama agar tidak tertutup overlay */
+main,
+nav,
+footer {
+    position: relative;
+    z-index: 1;
+}
+
+body {
+    background-color: var(--bg-light);
+    font-family: 'Segoe UI', sans-serif;
+    color: var(--text-dark);
+    margin: 0;
+    padding: 0;
+}
+
+/* ----------- TABEL ----------- */
+.table {
+    font-size: 0.875rem;
+    word-wrap: break-word;
+    table-layout: auto;
+}
+
+.table th,
+.table td {
+    padding: 0.5rem 0.75rem;
+    vertical-align: middle;
+    text-align: left;
+    max-width: 160px;
+    white-space: normal;
+}
+
+.table thead th {
+    background-color: var(--table-head-bg);
+    color: var(--white);
+    text-align: center;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: var(--table-stripe);
+}
+
+/* ----------- HEADING & TEXT ----------- */
+h2,
+h3,
+h4,
+h5 {
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+p.text-muted {
+    font-size: 0.9rem;
+    color: var(--text-muted) !important;
+    margin-top: 0.5rem;
+    margin-bottom: 1.25rem;
+}
+
+/* ----------- FORM & BUTTON ----------- */
+form select.form-select,
+form button {
+    font-size: 0.875rem;
+}
+
+.btn-sm {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+}
+
+/* ----------- KARTU RINGKASAN GRAFIK ----------- */
+.bg-white.p-3.rounded.shadow-sm {
+    min-height: 280px;
+    overflow-x: auto;
+}
+
+/* ----------- CONTAINER ----------- */
+.container {
+    padding-bottom: 3rem;
+}
+
+/* ----------- LOGIN GLASS STYLE (Opsional) ----------- */
+.login-glass {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+}
+
+.login-glass input {
+    background: rgba(255, 255, 255, 0.25);
+    border: none;
+    color: white;
+}
+
+.login-glass input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.login-glass .form-control:focus {
+    background-color: rgba(255, 255, 255, 0.35);
+    border: none;
+    color: white;
+    box-shadow: none;
+}
+
+.login-glass .btn-primary {
+    background-color: rgba(0, 123, 255, 0.7);
+    border: none;
+}
+
+.login-glass a {
+    color: #cfe8ff;
+}
+
+
+.bold-text {
+    font-weight: bold;
+}
+
+.custom-link-forgot {
+    color: blue;
+}
+
+.custom-link-register {
+    color: blue;
+}
